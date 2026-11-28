@@ -5718,5 +5718,25 @@
     "summary": "A Pomona Park resident in Putnam County, Florida reported an aggressive male monkey, estimated about three feet tall, near her home on November 14, 2026, with a neighbor reporting a second sighting nearby along County Road 308B. No attacks have been reported. County officials directed residents to the Florida Fish and Wildlife Conservation Commission's Exotic Species Hotline; the sighting adds to a pattern of feral monkey reports moving into northeast Florida, likely linked to established populations such as the one at Silver Springs State Park.",
     "sourceName": "Palatka Daily News",
     "sourceUrl": "https://www.palatkadailynews.com/articles/local-news-b/monkey-sightings-lead-state-local-officials-to-share-tips/"
+  },
+  {
+    "id": "2026-pt-lagos-zoo-capuchin-escape",
+    "title": "Capuchin Monkey Escapes Lagos Zoo in Portugal's Algarve, Recaptured After Four Days Eating Avocados",
+    "dateStart": "2026-11-23",
+    "dateEnd": "2026-11-27",
+    "city": "Lagos",
+    "state": "",
+    "country": "PT",
+    "lat": 37.1021,
+    "lng": -8.6756,
+    "tier": "confirmed",
+    "status": "resolved",
+    "category": "escape",
+    "count": 1,
+    "severity": "minor",
+    "radiusKm": 5,
+    "summary": "A capuchin monkey nicknamed 'Fugas' escaped its island enclosure at Zoo de Lagos in Portugal's Algarve region by crossing the water moat that normally confines it, going missing on Monday, November 23, 2026. The monkey spent several days roaming nearby farmland and was reported to be feasting on avocados at local plantations before zoo staff recaptured it on the morning of Friday, November 27, at the farm where it was last seen. It was returned to the zoo in good health and reunited with its troop. Translated and summarized from Portuguese-language reporting (Observador, Correio da Manha, Portugal Resident); confirmed by multiple independent outlets.",
+    "sourceName": "Observador",
+    "sourceUrl": "https://observador.pt/2026/11/27/macaco-que-fugiu-do-zoo-de-lagos-e-capturado-em-plantacao-de-abacate/"
   }
 ]
