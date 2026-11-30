@@ -5738,5 +5738,25 @@
     "summary": "A capuchin monkey nicknamed 'Fugas' escaped its island enclosure at Zoo de Lagos in Portugal's Algarve region by crossing the water moat that normally confines it, going missing on Monday, November 23, 2026. The monkey spent several days roaming nearby farmland and was reported to be feasting on avocados at local plantations before zoo staff recaptured it on the morning of Friday, November 27, at the farm where it was last seen. It was returned to the zoo in good health and reunited with its troop. Translated and summarized from Portuguese-language reporting (Observador, Correio da Manha, Portugal Resident); confirmed by multiple independent outlets.",
     "sourceName": "Observador",
     "sourceUrl": "https://observador.pt/2026/11/27/macaco-que-fugiu-do-zoo-de-lagos-e-capturado-em-plantacao-de-abacate/"
+  },
+  {
+    "id": "2026-nm-albuquerque-lovelace-arm-break",
+    "title": "Monkey Euthanized After Handlers Break His Arm During Restraint Training at Lovelace Biomedical",
+    "dateStart": "2026-11-19",
+    "dateEnd": "2026-11-19",
+    "city": "Albuquerque",
+    "state": "NM",
+    "country": "US",
+    "lat": 35.0844,
+    "lng": -106.6504,
+    "tier": "reported",
+    "status": "resolved",
+    "category": "lab_incident",
+    "count": 1,
+    "severity": "major",
+    "radiusKm": 5,
+    "summary": "On November 19, 2026, the animal rights group PETA said federal regulators had cited Lovelace Biomedical Research Institute in Albuquerque, New Mexico, after a staff member broke the arm of a three-year-old monkey during pole-and-collar restraint-chair training, leading to the animal being euthanized. PETA said the USDA issued a critical Animal Welfare Act citation over the incident. The facility drew repeated USDA citations in 2025, including one after a monkey was found alive in a plastic bag inside a refrigerator intended for dead animals. Reported via a PETA press statement referencing a USDA citation; the primary USDA document could not be independently accessed to confirm every detail.",
+    "sourceName": "PETA",
+    "sourceUrl": "https://www.peta.org/media/news-releases/monkey-killed-after-handlers-break-his-arm-at-lovelace-biomedical-peta-statement/"
   }
 ]
