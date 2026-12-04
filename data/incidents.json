@@ -5798,5 +5798,25 @@
     "summary": "A five-year-old boy named Sameer was playing outside his home in Gulaothi, Bulandshahr district, Uttar Pradesh, India, on November 28, 2026, when a monkey from a nearby troop attacked and bit him on the neck. The child was given an anti-rabies vaccine; the family said they had previously warned municipal and forest authorities about the troop without action, and a deputy range officer said a rescue operation would be carried out. Translated from Hindi-language coverage.",
     "sourceName": "Amar Ujala",
     "sourceUrl": "https://www.amarujala.com/delhi-ncr/ghaziabad/monkey-attacks-five-year-old-child-child-injured-ghaziabad-news-c-133-1-bul1037-171922-2026-11-28"
+  },
+  {
+    "id": "2026-br-itaiopolis-bugio-attack",
+    "title": "Howler Monkey Bites 7-Year-Old Girl in Itaiopolis, Brazil",
+    "dateStart": "2026-11-29",
+    "dateEnd": "2026-11-29",
+    "city": "Itaiopolis",
+    "state": "",
+    "country": "BR",
+    "lat": -26.338,
+    "lng": -49.907,
+    "tier": "confirmed",
+    "status": "resolved",
+    "category": "attack",
+    "count": 1,
+    "severity": "minor",
+    "radiusKm": 10,
+    "summary": "A howler monkey (bugio) suddenly appeared and bit a 7-year-old girl on the arms and legs in the Bom Jesus neighborhood of Itaiopolis, Santa Catarina, Brazil, on November 29, 2026. The animal fled after the attack and the girl was treated by municipal health services; officials said her condition showed no signs of severity. Local health authorities issued a public advisory urging residents not to touch, feed, or attempt to capture howler monkeys, noting the species also serves as a sentinel for yellow fever surveillance in the region. Translated from Portuguese-language sources (D+News, NSC Total, Portal RBV, JMais).",
+    "sourceName": "NSC Total",
+    "sourceUrl": "https://www.nsctotal.com.br/saude/crianca-e-mordida-por-macaco-bugio-em-sc-e-caso-acende-alerta-veja-cuidados"
   }
 ]
