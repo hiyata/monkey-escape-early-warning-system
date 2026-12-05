@@ -5818,5 +5818,25 @@
     "summary": "A howler monkey (bugio) suddenly appeared and bit a 7-year-old girl on the arms and legs in the Bom Jesus neighborhood of Itaiopolis, Santa Catarina, Brazil, on November 29, 2026. The animal fled after the attack and the girl was treated by municipal health services; officials said her condition showed no signs of severity. Local health authorities issued a public advisory urging residents not to touch, feed, or attempt to capture howler monkeys, noting the species also serves as a sentinel for yellow fever surveillance in the region. Translated from Portuguese-language sources (D+News, NSC Total, Portal RBV, JMais).",
     "sourceName": "NSC Total",
     "sourceUrl": "https://www.nsctotal.com.br/saude/crianca-e-mordida-por-macaco-bugio-em-sc-e-caso-acende-alerta-veja-cuidados"
+  },
+  {
+    "id": "2026-jp-yokohama-lone-macaque-sighting",
+    "title": "Lone Macaque Repeatedly Sighted Across Yokohama, Japan",
+    "dateStart": "2026-11-23",
+    "dateEnd": "2026-11-27",
+    "city": "Yokohama",
+    "state": "",
+    "country": "JP",
+    "lat": 35.4487,
+    "lng": 139.6364,
+    "tier": "confirmed",
+    "status": "at_large",
+    "category": "sighting",
+    "count": 1,
+    "severity": "minor",
+    "radiusKm": 10,
+    "summary": "A Japanese macaque separated from its troop, likely from western Kanagawa Prefecture, was reported at least a dozen times in residential areas of Yokohama between November 23 and 25, 2026, with a further sighting on November 27 near JR Sakuragicho Station in the city-center Nishi-ku district. The city of Yokohama issued an official advisory urging residents not to feed, approach, chase, or make eye contact with the animal, noting that young male macaques sometimes wander far from their home troop into urban areas; capture is restricted under Japan wildlife protection law. Translated and summarized from Japanese-language reporting (NHK, City of Yokohama official notice); confirmed by both the city government and NHK.",
+    "sourceName": "NHK",
+    "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261127de82694"
   }
 ]
