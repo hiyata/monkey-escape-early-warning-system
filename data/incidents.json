@@ -5918,5 +5918,25 @@
     "summary": "Yushan National Park authorities warned visitors on December 6, 2026 that Formosan rock macaques near the Tataka area had been breaking into parked vehicles and a tour bus to steal food and trash bags; a reporter witnessed a macaque pull a bag from an open car trunk. Park officials reminded visitors that feeding wildlife is illegal, punishable by a fine up to NT$3,000, and urged people to keep doors, trunks, and windows closed. The park has previously recorded macaque bites and scratches to tourists in the same area. Corroborated by Focus Taiwan and Taipei Times.",
     "sourceName": "Focus Taiwan",
     "sourceUrl": "https://focustaiwan.tw/society/202612060010"
+  },
+  {
+    "id": "2026-es-camarles-primate-supplier-probe",
+    "title": "Spanish Court Opens Investigation Into Europe's Largest Primate-Experimentation Supplier Over Macaque Import Irregularities",
+    "dateStart": "2026-12-02",
+    "dateEnd": "2026-12-04",
+    "city": "Camarles",
+    "state": "",
+    "country": "ES",
+    "lat": 40.8258,
+    "lng": 0.7956,
+    "tier": "confirmed",
+    "status": "monitoring",
+    "category": "lab_incident",
+    "count": 1,
+    "severity": "major",
+    "radiusKm": 25,
+    "summary": "A court in Tortosa, Spain opened judicial proceedings against Camarney S.L., a primate breeding and import facility in Camarles, Catalonia that supplies crab-eating (cynomolgus) macaques for biomedical research, after animal-protection groups GEPEC-EdC, Abolicion Vivisection and Fundacion contra el Maltrato Animal filed a complaint. The complaint alleges irregularities in the import, transport and husbandry of the endangered macaques, including claims that health certificates and necropsy records were altered or erased. Camarney imports macaques mainly from Mauritius and Vietnam and is owned by Noveprim Ltd, in which US firm Charles River Laboratories holds a minority stake; the Catalan government had separately opened a sanctions file after a 2023 inspection found deficiencies. Translated from Spanish and Catalan sources; no ruling had been issued as of early December and the company had not commented.",
+    "sourceName": "Diari de Tarragona",
+    "sourceUrl": "https://www.diaridetarragona.com/ebre/277236/juez-investiga-centro-primates-experimentacion-camarles.html"
   }
 ]
