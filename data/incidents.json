@@ -5938,5 +5938,25 @@
     "summary": "A court in Tortosa, Spain opened judicial proceedings against Camarney S.L., a primate breeding and import facility in Camarles, Catalonia that supplies crab-eating (cynomolgus) macaques for biomedical research, after animal-protection groups GEPEC-EdC, Abolicion Vivisection and Fundacion contra el Maltrato Animal filed a complaint. The complaint alleges irregularities in the import, transport and husbandry of the endangered macaques, including claims that health certificates and necropsy records were altered or erased. Camarney imports macaques mainly from Mauritius and Vietnam and is owned by Noveprim Ltd, in which US firm Charles River Laboratories holds a minority stake; the Catalan government had separately opened a sanctions file after a 2023 inspection found deficiencies. Translated from Spanish and Catalan sources; no ruling had been issued as of early December and the company had not commented.",
     "sourceName": "Diari de Tarragona",
     "sourceUrl": "https://www.diaridetarragona.com/ebre/277236/juez-investiga-centro-primates-experimentacion-camarles.html"
+  },
+  {
+    "id": "2026-bz-placencia-capuchin-escape",
+    "title": "Escaped Pet Capuchin Monkey Loose in Placencia Village, Belize",
+    "dateStart": "2026-12-10",
+    "dateEnd": "2026-12-10",
+    "city": "Placencia",
+    "state": "",
+    "country": "BZ",
+    "lat": 16.5165,
+    "lng": -88.3667,
+    "tier": "reported",
+    "status": "at_large",
+    "category": "escape",
+    "count": 1,
+    "severity": "minor",
+    "radiusKm": 10,
+    "summary": "A pet capuchin monkey escaped from captivity and has been confirmed roaming Placencia Village, Belize, as of December 10, 2026. The Crocodile Research Coalition is coordinating with the Belize Forest Department and Wildtracks to safely recover the animal before it is injured by dogs or other animals, and is asking residents to report sightings. Capuchin monkeys are not native to Belize, and keeping one as a pet is illegal there.",
+    "sourceName": "Love FM Belize",
+    "sourceUrl": "https://lovefm.com/authorities-working-to-recover-escaped-capuchin-monkey-in-placencia/"
   }
 ]
