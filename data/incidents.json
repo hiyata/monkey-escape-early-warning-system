@@ -5958,5 +5958,25 @@
     "summary": "A pet capuchin monkey escaped from captivity and has been confirmed roaming Placencia Village, Belize, as of December 10, 2026. The Crocodile Research Coalition is coordinating with the Belize Forest Department and Wildtracks to safely recover the animal before it is injured by dogs or other animals, and is asking residents to report sightings. Capuchin monkeys are not native to Belize, and keeping one as a pet is illegal there.",
     "sourceName": "Love FM Belize",
     "sourceUrl": "https://lovefm.com/authorities-working-to-recover-escaped-capuchin-monkey-in-placencia/"
+  },
+  {
+    "id": "2026-hn-tegucigalpa-capuchin-sighting",
+    "title": "White-Faced Capuchin Monkey Spotted Wandering Near Tegucigalpa Park, Honduras",
+    "dateStart": "2026-12-12",
+    "dateEnd": "2026-12-12",
+    "city": "Tegucigalpa",
+    "state": "",
+    "country": "HN",
+    "lat": 14.1152,
+    "lng": -87.1823,
+    "tier": "reported",
+    "status": "at_large",
+    "category": "sighting",
+    "count": 1,
+    "severity": "minor",
+    "radiusKm": 10,
+    "summary": "Honduran environmental authorities issued an advisory on December 12, 2026 warning residents of Tegucigalpa about a white-faced capuchin monkey, a species listed as Vulnerable by the IUCN, wandering in wooded areas near Parque Naciones Unidas (El Picacho) on a hill overlooking the capital. Officials urged people not to approach, feed, or attempt to capture the animal, and to keep children and pets away to avoid bites or scratches. The monkey's origin, whether wild or an escaped captive, was not reported, and no capture operation had been confirmed as of the report. Translated from Spanish-language coverage; single-source account.",
+    "sourceName": "El Heraldo",
+    "sourceUrl": "https://www.elheraldo.hn/tegucigalpa/alertan-por-mono-cara-blanca-deambula-en-las-cercanias-picacho-tegucigalpa-CJ32912101"
   }
 ]
