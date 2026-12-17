@@ -5823,7 +5823,7 @@
     "id": "2026-jp-yokohama-lone-macaque-sighting",
     "title": "Lone Macaque Repeatedly Sighted Across Yokohama, Japan",
     "dateStart": "2026-11-23",
-    "dateEnd": "2026-11-27",
+    "dateEnd": "2026-12-11",
     "city": "Yokohama",
     "state": "",
     "country": "JP",
@@ -5835,9 +5835,9 @@
     "count": 1,
     "severity": "minor",
     "radiusKm": 10,
-    "summary": "A Japanese macaque separated from its troop, likely from western Kanagawa Prefecture, was reported at least a dozen times in residential areas of Yokohama between November 23 and 25, 2026, with a further sighting on November 27 near JR Sakuragicho Station in the city-center Nishi-ku district. The city of Yokohama issued an official advisory urging residents not to feed, approach, chase, or make eye contact with the animal, noting that young male macaques sometimes wander far from their home troop into urban areas; capture is restricted under Japan wildlife protection law. Translated and summarized from Japanese-language reporting (NHK, City of Yokohama official notice); confirmed by both the city government and NHK.",
-    "sourceName": "NHK",
-    "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261127de82694"
+    "summary": "A Japanese macaque separated from its troop, likely from western Kanagawa Prefecture, was reported at least a dozen times in residential areas of Yokohama starting November 23, 2026, including a November 27 sighting near JR Sakuragicho Station in the city-center Nishi-ku district. Sightings have continued into December, with the City of Yokohama's official wildlife-sighting tracker logging further appearances in Naka Ward (Yamate, December 8-9; Motomachi and Honmoku, December 10; Honmoku Oosato-cho, December 11) as of its last update. The city continues to advise residents not to feed, approach, chase, or make eye contact with the animal; capture is restricted under Japan wildlife protection law. Translated and summarized from Japanese-language reporting (NHK; City of Yokohama official notice).",
+    "sourceName": "City of Yokohama",
+    "sourceUrl": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kankyohozen/katudo/yasei/saru20201110.html"
   },
   {
     "id": "2026-in-jhajjar-attack",
